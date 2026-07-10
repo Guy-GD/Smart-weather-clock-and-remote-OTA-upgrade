@@ -7,27 +7,27 @@
 #define WHITE	0xffff
 #define BLACK	0x0000
 #define YELLOW  0xFFE0
-#define GRAY0   0xEF7D   	//»ÒÉ«0 3165 00110 001011 00101
-#define GRAY1   0x8410      	//»ÒÉ«1      00000 000000 00000
-#define GRAY2   0x4208      	//»ÒÉ«2  1111111111011111
+#define GRAY0   0xEF7D   	//ï¿½ï¿½É«0 3165 00110 001011 00101
+#define GRAY1   0x8410      	//ï¿½ï¿½É«1      00000 000000 00000
+#define GRAY2   0x4208      	//ï¿½ï¿½É«2  1111111111011111
 
-#define LCD_CTRLA   	  	GPIOA		//¶¨ÒåTFTÊý¾Ý¶Ë¿Ú
-#define LCD_CTRLB   	  	GPIOB		//¶¨ÒåTFTÊý¾Ý¶Ë¿Ú
+#define LCD_CTRLA   	  	GPIOB		//TFTæŽ§åˆ¶ç«¯å£A
+#define LCD_CTRLB   	  	GPIOB		//TFTæŽ§åˆ¶ç«¯å£B
 
-#define LCD_SCL        	GPIO_Pin_5	//PB13--->>TFT --SCL/SCK
-#define LCD_SDA        	GPIO_Pin_7	//PB15 MOSI--->>TFT --SDA/DIN
-#define LCD_RES					GPIO_Pin_0
-#define LCD_DC          GPIO_Pin_1
-#define LCD_CS          GPIO_Pin_10
+#define LCD_SCL        	GPIO_Pin_13	//PB13--->>TFT --SCL/SCK
+#define LCD_SDA        	GPIO_Pin_15	//PB15 MOSI--->>TFT --SDA/DIN
+#define LCD_RES				GPIO_Pin_14
+#define LCD_DC          GPIO_Pin_10
+#define LCD_CS          GPIO_Pin_12
 #define LCD_BLK         GPIO_Pin_11
 
-//Òº¾§¿ØÖÆ¿ÚÖÃ1²Ù×÷Óï¾äºê¶¨Òå
+//Òºï¿½ï¿½ï¿½ï¿½ï¿½Æ¿ï¿½ï¿½ï¿½1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ê¶¨ï¿½ï¿½
 #define	LCD_SCL_SET  	LCD_CTRLA->BSRR=LCD_SCL    
 #define	LCD_SDA_SET  	LCD_CTRLA->BSRR=LCD_SDA   
 #define	LCD_CS_SET  	LCD_CTRLA->BSRR=LCD_CS   
 #define	LCD_DC_SET  	LCD_CTRLB->BSRR=LCD_DC 
 #define	LCD_RES_SET  	LCD_CTRLB->BSRR=LCD_RES 
-//Òº¾§¿ØÖÆ¿ÚÖÃ0²Ù×÷Óï¾äºê¶¨Òå
+//Òºï¿½ï¿½ï¿½ï¿½ï¿½Æ¿ï¿½ï¿½ï¿½0ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ê¶¨ï¿½ï¿½
 #define	LCD_SCL_CLR  	LCD_CTRLA->BRR=LCD_SCL  
 #define	LCD_SDA_CLR  	LCD_CTRLA->BRR=LCD_SDA 
 #define	LCD_CS_CLR  	LCD_CTRLA->BRR=LCD_CS 
